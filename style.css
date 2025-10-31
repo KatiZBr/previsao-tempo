@@ -1,0 +1,109 @@
+
+body {
+    font-family: 'Times New Roman', Times, serif;
+    background-color: #f0f0f0;
+    display: flex;
+    justify-content: center; 
+    align-items: center; 
+    min-height: 100vh;
+    margin: 0;
+}
+
+
+.content-wrapper {
+    width: 800px; 
+    background: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+}
+
+
+.search-box {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.search-box input {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 1.2rem;
+    padding: 10px;
+    border: 2px solid #ccc;
+    border-radius: 5px 0 0 5px;
+    width: 70%;
+}
+
+.search-box button {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 1.2rem;
+    padding: 10px 15px;
+    border: 2px solid #ccc;
+    border-left: none;
+    background-color: #e0e0e0;
+    cursor: pointer;
+    border-radius: 0 5px 5px 0;
+}
+
+
+.weather-container {
+    display: flex; 
+    gap: 20px; 
+}
+
+
+.city-image {
+    flex: 1; 
+}
+
+.city-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    border: 2px solid #000; 
+}
+
+.weather-info {
+    flex: 1.5; 
+    display: flex;
+    flex-direction: column; 
+    justify-content: center; 
+    padding-left: 20px;
+    border-left: 2px solid #eee;
+}
+
+.weather-info h2 {
+    margin: 8px 0;
+}
+
+#nome-cidade {
+    font-size: 2.5rem;
+    font-weight: bold;
+}
+
+#temperatura {
+    font-size: 3rem;
+    color: #333;
+}
+
+
+.description-box {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background-color: #f9f9f9;
+    padding: 5px 10px;
+    border-radius: 5px;
+    border: 1px solid #ddd;
+}
+
+#img-icon {
+    width: 50px; 
+    height: 50px;
+}
+
+#previsao {
+    font-size: 1.5rem;
+    text-transform: capitalize; 
+    margin: 0;
+}
